@@ -23,7 +23,7 @@ Eventory is a polished event management app built with Next.js, TypeScript, Tail
    copy .env.example .env.local
    ```
 
-3. Set `MONGODB_URI` in `.env.local`.
+3. Set `MONGODB_URI` in `.env.local` with your real MongoDB Atlas connection string.
 
 4. Run the app:
 
